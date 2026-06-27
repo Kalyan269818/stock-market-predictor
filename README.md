@@ -131,16 +131,7 @@ Final verdict:
 - **≥ 3 attributes negative** → "Stock Faith is Negative ❌"
 - All positive → "Strong Buy Signal 🚀"
 
----
 
-## 📄 Research Paper
-
-This project is based on the research paper:
-
-> **"Share Market Faith Prediction Using LSTM Algorithm"**  
-> Chiraag P V, Kalyan K, Namratha P — Global Academy of Technology, Bengaluru (2021)
-
----
 
 ## 📝 License
 
